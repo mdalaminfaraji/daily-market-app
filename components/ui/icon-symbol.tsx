@@ -25,6 +25,16 @@ const MAPPING = {
   magnifyingglass: "search",
   "bolt.fill": "flash-on",
   "cart.fill": "shopping-cart",
+  "trash.fill": "delete",
+  "xmark.circle.fill": "cancel",
+  minus: "remove",
+  plus: "add",
+  "person.crop.circle": "person",
+  gear: "settings",
+  "info.circle": "info",
+  heart: "favorite",
+  "basket.fill": "shopping-basket",
+  "leaf.fill": "eco",
 } as IconMapping;
 
 /**
